@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import LogoStrip from "@/components/LogoStrip";
 import About from "@/components/About";
 import Events from "@/components/Events";
 import Schedule from "@/components/Schedule";
@@ -12,6 +13,7 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Navbar />
       <Hero />
+      <LogoStrip />
       <About />
       <Events />
       <Schedule />

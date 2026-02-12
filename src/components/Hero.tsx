@@ -195,7 +195,7 @@ const Hero = () => {
     >
       {/* Base background with parallax */}
       <motion.div className="absolute inset-0" style={{ scale: bgScale }}>
-        <img src={heroBg} alt="" className="w-full h-full object-cover" />
+        <img src={heroBg} alt="" className="w-full h-full object-cover object-center" />
         <div className="absolute inset-0 bg-gradient-to-b from-background/40 via-background/50 to-background" />
       </motion.div>
 
@@ -320,11 +320,11 @@ const Hero = () => {
   transition={{ duration: 1, delay: 0.2 }}
   className="mb-6 space-y-1"
 >
-  <p className="text-xs md:text-4xl uppercase tracking-[0.25em] text-foreground font-medium whitespace-nowrap">
+  <p className="text-[10px] sm:text-xs md:text-4xl uppercase tracking-[0.18em] sm:tracking-[0.25em] text-foreground font-medium text-center whitespace-normal md:whitespace-nowrap">
     Dhirajlal Gandhi College of Technology
   </p>
 
-  <p className="text-xs md:text-2xl uppercase tracking-[0.2em] text-foreground whitespace-nowrap">
+  <p className="text-[10px] sm:text-xs md:text-2xl uppercase tracking-[0.16em] sm:tracking-[0.2em] text-foreground text-center whitespace-normal md:whitespace-nowrap">
     Department of Computer Science & Engineering
   </p>
 
