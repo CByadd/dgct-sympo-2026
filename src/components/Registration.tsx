@@ -1,20 +1,17 @@
 import { motion, useInView } from "framer-motion";
-import { useRef, useState } from "react";
+import { useRef } from "react";
 import { Swords } from "lucide-react";
+import qrCode from "@/assets/qr.png";
+import { Button } from "@/components/ui/button";
+import { REGISTER_URL } from "@/lib/links";
 
 const Registration = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-100px" });
-  const [submitted, setSubmitted] = useState(false);
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    setSubmitted(true);
-  };
 
   return (
     <section id="register" className="py-24 bg-radial-dark" ref={ref}>
-      <div className="container mx-auto px-4 max-w-xl">
+      <div className="container mx-auto px-4 max-w-5xl">
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
@@ -28,49 +25,51 @@ const Registration = () => {
           <div className="katana-line w-48 mx-auto" />
         </motion.div>
 
-        {/* <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ delay: 0.3, duration: 0.7 }}
-        >
-          {submitted ? (
-            <motion.div
-              initial={{ scale: 0.8, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              className="text-center py-12"
-            >
-              <Swords className="mx-auto mb-4 text-primary" size={48} />
-              <h3 className="font-display text-2xl text-foreground mb-2">Welcome, Slayer!</h3>
-              <p className="text-muted-foreground">Your registration has been received. Prepare for battle.</p>
-            </motion.div>
-          ) : (
-            <form onSubmit={handleSubmit} className="space-y-4">
-              {[
-                { name: "name", label: "Full Name", type: "text", placeholder: "Tanjiro Kamado" },
-                { name: "email", label: "Email", type: "email", placeholder: "slayer@NOVITAS.com" },
-                { name: "college", label: "College", type: "text", placeholder: "Your institution" },
-                { name: "phone", label: "Phone", type: "tel", placeholder: "+91 XXXXX XXXXX" },
-              ].map((field) => (
-                <div key={field.name}>
-                  <label className="block text-sm text-muted-foreground mb-1">{field.label}</label>
-                  <input
-                    type={field.type}
-                    placeholder={field.placeholder}
-                    required
-                    className="w-full bg-card border border-border rounded-md px-4 py-3 text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/30 transition-all"
-                  />
-                </div>
-              ))}
-              <button
-                type="submit"
-                className="w-full gradient-flame text-accent-foreground font-bold py-3 rounded-md tracking-wider hover:scale-[1.02] transition-transform duration-300 animate-pulse-glow flex items-center justify-center gap-2"
-              >
-                <Swords size={18} />
-                Begin Your Journey
-              </button>
-            </form>
-          )}
-        </motion.div> */}
+        <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr] items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            animate={inView ? { opacity: 1, x: 0 } : {}}
+            transition={{ delay: 0.2, duration: 0.7 }}
+            className="space-y-6"
+          >
+            <p className="text-muted-foreground text-base md:text-lg leading-relaxed">
+              Scan the QR code to register instantly, or tap the button below to open the
+              registration form. Limited slots are available for each event.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button asChild size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
+                <a href={REGISTER_URL} target="_blank" rel="noreferrer">
+                  <Swords className="mr-2" />
+                  Register Now
+                </a>
+              </Button>
+              <Button asChild variant="outline" size="lg">
+                <a href={REGISTER_URL} target="_blank" rel="noreferrer">
+                  Open Form
+                </a>
+              </Button>
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            animate={inView ? { opacity: 1, x: 0 } : {}}
+            transition={{ delay: 0.35, duration: 0.7 }}
+            className="relative rounded-2xl border border-white/10 bg-card/60 backdrop-blur-xl p-6 shadow-[0_20px_50px_rgba(0,0,0,0.45)]"
+          >
+            <div className="absolute -top-6 left-6 inline-flex items-center gap-2 rounded-full border border-primary/40 bg-background/80 px-4 py-2 text-xs uppercase tracking-[0.3em] text-primary">
+              QR Scan
+            </div>
+            <img
+              src={qrCode}
+              alt="Registration QR code"
+              className="mx-auto w-full max-w-[260px] rounded-xl bg-white p-3"
+            />
+            <p className="text-center text-sm text-muted-foreground mt-4">
+              Scan with your phone camera to jump to the registration form.
+            </p>
+          </motion.div>
+        </div>
       </div>
     </section>
   );

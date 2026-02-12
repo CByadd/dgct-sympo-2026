@@ -1,13 +1,47 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
+import imageOne from "@/assets/1 (1).jpg";
+import imageTwo from "@/assets/1 (2).jpg";
+import videoOne from "@/assets/1 (1).mp4";
+import videoTwo from "@/assets/1 (2).mp4";
+import videoThree from "@/assets/1 (3).mp4";
 
 const galleryItems = [
-  { title: "Hackathon Frenzy", color: "from-primary/60" },
-  { title: "Cultural Night", color: "from-accent/60" },
-  { title: "Gaming Arena", color: "from-secondary/60" },
-  { title: "Tech Talks", color: "from-primary/60" },
-  { title: "Art Battle", color: "from-accent/60" },
-  { title: "Workshops", color: "from-secondary/60" },
+  {
+    id: "video-1",
+    title: "Arena Highlights",
+    type: "video",
+    src: videoOne,
+    className: "md:col-span-3 md:row-span-2",
+  },
+  {
+    id: "image-1",
+    title: "Cosplay Focus",
+    type: "image",
+    src: imageOne,
+    className: "md:col-span-3",
+  },
+  {
+    id: "video-2",
+    title: "Stage Moments",
+    type: "video",
+    src: videoTwo,
+    className: "md:col-span-2",
+  },
+  {
+    id: "image-2",
+    title: "Creative Sparks",
+    type: "image",
+    src: imageTwo,
+    className: "md:col-span-2",
+  },
+  {
+    id: "video-3",
+    title: "Team Energy",
+    type: "video",
+    src: videoThree,
+    className: "md:col-span-2",
+  },
 ];
 
 const Gallery = () => {
@@ -30,43 +64,40 @@ const Gallery = () => {
           <div className="katana-line w-48 mx-auto" />
         </motion.div>
 
-        {/* <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <div className="grid gap-4 md:grid-cols-6 auto-rows-[180px] md:auto-rows-[200px]">
           {galleryItems.map((item, i) => (
             <motion.div
-              key={item.title}
-              initial={{ opacity: 0, scale: 0.9 }}
-              animate={inView ? { opacity: 1, scale: 1 } : {}}
-              transition={{ delay: 0.1 * i, duration: 0.5 }}
-              className="group relative aspect-square bg-card border border-border rounded-lg overflow-hidden cursor-pointer"
+              key={item.id}
+              initial={{ opacity: 0, y: 24 }}
+              animate={inView ? { opacity: 1, y: 0 } : {}}
+              transition={{ delay: 0.1 * i, duration: 0.6 }}
+              className={`group relative overflow-hidden rounded-2xl border border-white/10 bg-card/40 backdrop-blur-xl ${item.className}`}
             >
-              
-              <div className="absolute inset-0 bg-gradient-to-br from-muted to-card" />
-              <div className="absolute inset-0 opacity-20">
-                {Array.from({ length: 6 }).map((_, j) => (
-                  <div
-                    key={j}
-                    className="absolute w-px bg-border"
-                    style={{
-                      left: `${(j + 1) * 16}%`,
-                      top: 0,
-                      bottom: 0,
-                      opacity: 0.3,
-                    }}
-                  />
-                ))}
-              </div>
-
-            
-              <div
-                className={`absolute inset-0 bg-gradient-to-t ${item.color} to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-4`}
-              >
-                <p className="font-display text-sm md:text-base font-bold text-foreground translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+              {item.type === "video" ? (
+                <video
+                  className="h-full w-full object-cover"
+                  src={item.src}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                />
+              ) : (
+                <img
+                  className="h-full w-full object-cover"
+                  src={item.src}
+                  alt={item.title}
+                />
+              )}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-100" />
+              <div className="absolute inset-x-0 bottom-0 p-4">
+                <p className="font-display text-sm md:text-base font-bold text-white/90">
                   {item.title}
                 </p>
               </div>
             </motion.div>
           ))}
-        </div> */}
+        </div>
       </div>
     </section>
   );

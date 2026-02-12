@@ -3,7 +3,8 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { Flame, Swords } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import heroBg from "@/assets/hero-bg.jpg";
+import heroBg from "@/assets/hero-bg.png";
+import { REGISTER_URL } from "@/lib/links";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -18,6 +19,7 @@ const Hero = () => {
   const ctaRef = useRef<HTMLDivElement>(null);
   const slashRef = useRef<HTMLDivElement>(null);
   const lineRef = useRef<HTMLDivElement>(null);
+  
 
   const { scrollYProgress } = useScroll({
     target: sectionRef,
@@ -299,7 +301,7 @@ const Hero = () => {
 
       {/* Hero content */}
       <motion.div
-        className="relative z-10 text-center px-4 max-w-5xl"
+        className="relative z-10 text-center px-4 max-w-[80dvw]"
         style={{ y: contentY }}
       >
         {/* Flame icon */}
@@ -310,6 +312,27 @@ const Hero = () => {
         >
           <Flame className="mx-auto mb-5 text-primary animate-flicker drop-shadow-[0_0_15px_hsl(0_78%_52%/0.6)]" size={52} />
         </motion.div>
+
+        {/* College Intro */}
+<motion.div
+  initial={{ opacity: 0, y: -20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 1, delay: 0.2 }}
+  className="mb-6 space-y-1"
+>
+  <p className="text-xs md:text-4xl uppercase tracking-[0.25em] text-foreground font-medium whitespace-nowrap">
+    Dhirajlal Gandhi College of Technology
+  </p>
+
+  <p className="text-xs md:text-2xl uppercase tracking-[0.2em] text-foreground whitespace-nowrap">
+    Department of Computer Science & Engineering
+  </p>
+
+  <p className="text-xs md:text-sm uppercase tracking-[0.35em] text-accent font-semibold mt-2">
+    Presents
+  </p>
+</motion.div>
+
 
         {/* Subtitle with GSAP word split */}
         <p
@@ -323,7 +346,7 @@ const Hero = () => {
         <div className="relative overflow-hidden mb-3" style={{ perspective: "600px" }}>
           <h1
             ref={titleRef}
-            className="font-display text-4xl md:text-6xl lg:text-8xl font-black text-foreground text-glow-red leading-tight"
+            className="font-display text-2xl md:text-4xl lg:text-6xl font-black text-foreground text-glow-red leading-tight"
           >
             NOVITAS 2026
           </h1>
@@ -360,7 +383,9 @@ const Hero = () => {
         {/* CTA Buttons */}
         <div ref={ctaRef} className="flex flex-col sm:flex-row gap-4 justify-center">
           <motion.a
-            href="#register"
+            href={REGISTER_URL}
+            target="_blank"
+            rel="noreferrer"
             className="group relative inline-flex items-center gap-2 px-9 py-3.5 rounded-md gradient-flame text-accent-foreground font-bold tracking-wider overflow-hidden animate-pulse-glow"
             whileHover={{ scale: 1.06 }}
             whileTap={{ scale: 0.97 }}
