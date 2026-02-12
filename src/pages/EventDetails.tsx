@@ -390,7 +390,7 @@ const EventDetails = () => {
               </ul>
             </motion.div>
 
-            <motion.div
+            {/* <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 1.0, duration: 0.6 }}
@@ -408,7 +408,7 @@ const EventDetails = () => {
                   </li>
                 ))}
               </ul>
-            </motion.div>
+            </motion.div> */}
 
             <motion.div
               initial={{ opacity: 0, y: 30 }}
@@ -443,7 +443,7 @@ const EventDetails = () => {
               className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-3 text-lg"
             >
               <a href={REGISTER_URL} target="_blank" rel="noreferrer">
-                Register for {event.title}
+                Register Here
               </a>
             </Button>
           </motion.div>

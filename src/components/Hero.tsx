@@ -346,7 +346,7 @@ const Hero = () => {
         <div className="relative overflow-hidden mb-3" style={{ perspective: "600px" }}>
           <h1
             ref={titleRef}
-            className="font-display text-2xl md:text-4xl lg:text-6xl font-black text-foreground text-glow-red leading-tight"
+            className="font-novitas text-2xl md:text-4xl lg:text-6xl font-black text-foreground text-glow-red leading-tight"
           >
             NOVITAS 2026
           </h1>
