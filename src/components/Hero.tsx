@@ -344,19 +344,21 @@ const Hero = () => {
 
         {/* Title with GSAP character split */}
         <div className="relative overflow-hidden mb-3" style={{ perspective: "600px" }}>
-          <h1
-            ref={titleRef}
-            className="font-novitas text-2xl md:text-4xl lg:text-6xl font-black text-foreground text-glow-red leading-tight"
-          >
-            NOVITAS 2026
-          </h1>
-          {/* Katana slash overlay */}
-          <div
-            ref={slashRef}
-            className="absolute inset-0 pointer-events-none"
-            style={{ transform: "translateX(-110%)" }}
-          >
-            <div className="w-full h-full bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
+          <div className="relative inline-block overflow-hidden">
+            <h1
+              ref={titleRef}
+              className="font-novitas text-2xl md:text-4xl lg:text-6xl font-black text-foreground text-glow-red leading-tight"
+            >
+              NOVITAS 2026
+            </h1>
+            {/* Katana slash overlay */}
+            <div
+              ref={slashRef}
+              className="absolute inset-0 pointer-events-none"
+              style={{ transform: "translateX(-110%)" }}
+            >
+              <div className="w-full h-full bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
+            </div>
           </div>
         </div>
 
