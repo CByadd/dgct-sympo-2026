@@ -67,11 +67,22 @@
   body {
     @apply bg-background text-foreground font-body;
     overflow-x: hidden;
+    scroll-behavior: smooth;
   }
 
   html,
   #root {
     overflow-x: hidden;
+  }
+
+  .snap-y {
+    scroll-snap-type: y proximity;
+    scroll-behavior: smooth;
+  }
+
+  .snap-y > section {
+    scroll-snap-align: start;
+    scroll-snap-stop: normal;
   }
 
   ::selection {
