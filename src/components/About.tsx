@@ -90,7 +90,7 @@ const About = () => {
             />
 
             <motion.div
-              className="absolute w-[130%] h-[130%] rounded-full border border-primary/20"
+              className="absolute w-[130%] h-[130%]  "
               animate={{ rotate: 360 }}
               transition={{
                 duration: 30,
