@@ -38,18 +38,59 @@ const LogoStrip = () => {
               </div>
             ))}
           </div>
-            <div className="mb-6 rounded-xl border border-white/10 bg-background/30 px-4 py-4 text-center">
+         <div className="mb-6 rounded-xl border border-white/10 bg-background/30 px-4 py-5">
+  <div className="flex flex-col md:flex-row gap-8 text-center">
+    
+    {/* Convenor */}
+    <div className="flex-1 flex flex-col items-center justify-center">
+      <p className="text-xs tracking-[0.28em] uppercase text-secondary mb-3">
+        Convenor
+      </p>
+      <p className="text-sm text-foreground">
+        Dr. J. VAIJAYANTHIMALA, HOD/CSE
+      </p>
+    </div>
+
+    {/* Staff Coordinators */}
+    <div className="flex-1 flex flex-col items-center justify-center">
+      <p className="text-xs tracking-[0.28em] uppercase text-secondary mb-4">
+        Staff Coordinators
+      </p>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
+        <div>
+          <p className="text-sm text-foreground">Ms. J. Maheswari AP/CSE</p>
+          <p className="text-sm text-muted-foreground">Ph: 9150509038</p>
+        </div>
+
+        <div>
+          <p className="text-sm text-foreground">Ms. P. Vimala AP/CSE</p>
+          <p className="text-sm text-muted-foreground">Ph: 9789511939</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+          {/* <div className="mb-6 rounded-xl border border-white/10 bg-background/30 px-4 py-5 text-center">
             <p className="text-xs tracking-[0.28em] uppercase text-secondary mb-3">
-              Staff Coordinators
+              Resource Person
             </p>
-            <p className="text-sm text-foreground">Ms.J.Maheswari AP/CSE</p>
-            <p className="text-sm text-muted-foreground mb-2">Ph: 9150509038</p>
-            <p className="text-sm text-foreground">Ms.P.Vimala AP/CSE</p>
-            <p className="text-sm text-muted-foreground">Ph: 9789511939</p>
+            <p className="text-sm text-foreground">Nishant V S</p>
+            <p className="text-sm text-muted-foreground">Software Engineer</p>
+            <p className="text-sm text-muted-foreground">4 Years</p>
+            <p className="text-sm text-muted-foreground mb-4">
+              Innoppl IT Services Pvt Ltd Chennai
+            </p>
+            <p className="text-xs tracking-[0.28em] uppercase text-secondary mb-2">
+              Workshop Topic
+            </p>
+            <p className="text-sm text-foreground">BlockChain</p>
           </div>
           <p className="text-center text-xs text-muted-foreground mt-6">
             Three marks of the symposium, curated for official use.
-          </p>
+          </p> */}
         </div>
       </div>
     </section>
