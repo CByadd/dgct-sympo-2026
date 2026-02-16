@@ -196,10 +196,7 @@ export const events: Event[] = [
         "Mobile phone and internet usage are strictly prohibited",
         "A time limit will be given for each round"
       ],
-      eventCriteria: [
-        "Round 1: Participants will be given code snippets in Java & Python with bugs. They have to find the syntax errors and logical mistakes",
-        "Round 2: Participants will be given code snippets in Java and Python, analyze the code, and predict the output"
-      ],
+   
       prizes: [
         "Winners: Trophy + Gift cards",
         "Consolation prizes for participants"
