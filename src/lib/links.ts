@@ -1,1 +1,1 @@
-export const REGISTER_URL = "https://forms.gle/34rBUmeqrqGJJe4s9";
+export const REGISTER_URL = "https://tally.so/r/Zj642o";

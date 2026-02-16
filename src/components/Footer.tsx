@@ -6,6 +6,25 @@ const Footer = () => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-50px" });
 
+
+
+  const socialLinks = [
+  {
+    icon: Instagram,
+    href: "https://www.instagram.com/novitas_2k26",
+  },
+  // {
+  //   icon: Twitter,
+  //   href: "https://twitter.com/yourusername",
+  // },
+  {
+    icon: Youtube,
+    href: "https://youtube.com/yourchannel",
+  },
+];
+
+
+
   return (
     <footer id="contact" className="py-16 border-t border-border" ref={ref}>
       <div className="container mx-auto px-4">
@@ -43,20 +62,19 @@ const Footer = () => {
           </div>
 
           {/* Social */}
-          <div>
-            <h4 className="font-display text-lg text-foreground mb-4">Follow Us</h4>
-            <div className="flex gap-4">
-              {[Instagram, Twitter, Youtube].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#"
-                  className="w-10 h-10 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary hover:scale-110 transition-all duration-300"
-                >
-                  <Icon size={18} />
-                </a>
-              ))}
-            </div>
-          </div>
+          <div className="flex gap-4">
+    {socialLinks.map(({ icon: Icon, href }, i) => (
+      <a
+        key={i}
+        href={href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="w-10 h-10 rounded-full border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary hover:scale-110 transition-all duration-300"
+      >
+        <Icon size={18} />
+      </a>
+    ))}
+  </div>
         </motion.div>
 
         <div className="katana-line w-full mb-8" />
