@@ -188,12 +188,13 @@ export const events: Event[] = [
     poster: heroBgP,
     posterPalette: ["#0f172a", "#2563eb", "#22d3ee"],
     details: {
-      fullDescription: "Bug Hunt is an exciting technical event designed to test participants knowledge in Java and Python programming.\nThis game challenges students to identify coding errors and predict program outputs within a limited time",
+      fullDescription: "Bug Hunt is an exciting technical event designed to test participants' knowledge of Java and Python programming. This event challenges students to identify coding errors and predict program outputs within a limited time.",
       rules: [
-        "Team of 1-2 members",
-        "Time will be given for each round",
-        "No external help or internet usage allowed",
-        "Round 1 shortlisted participants can move to Round 2"
+        "Team size: 1-2 members",
+        "Two rounds will be conducted",
+        "Only shortlisted participants from Round 1 can proceed to Round 2",
+        "Mobile phone and internet usage are strictly prohibited",
+        "A time limit will be given for each round"
       ],
       eventCriteria: [
         "Round 1: Participants will be given code snippets in Java & Python with bugs. They have to find the syntax errors and logical mistakes",
@@ -205,18 +206,15 @@ export const events: Event[] = [
       ],
       schedule: "Evening session on Day 2",
       requirements: [
-        "Each team consists of 1–2 members",
-        "Time limit will be given for each round",
-        "No external help or internet usage allowed"
+        "Knowledge of Python and Java programming",
+        "Code snippets will be provided to the participants"
       ],
       staffCoordinators: [
-        "Ms.T.Kirubhavathi, AP/CSE",
-       
+        "Ms.T.Kirubhavathi, AP/CSE"
       ],
       studentCoordinators: [
         "Nandhini R - IV YR",
-        "Divya Darshini V - III YR",
-        
+        "Divya Darshini V - III YR"
       ]
     }
   },
@@ -328,3 +326,4 @@ export const events: Event[] = [
     }
   }
 ];
+
