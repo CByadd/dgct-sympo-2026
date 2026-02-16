@@ -108,7 +108,7 @@ const Events = () => {
                     </p>
                   </div>
                   <div className="rounded-full border border-white/10 px-5 py-2 text-sm text-muted-foreground bg-background/40">
-                    Single Workshop Slot
+                    BlockChain
                   </div>
                 </div>
               </motion.div>

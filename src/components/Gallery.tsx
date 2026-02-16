@@ -1,7 +1,7 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import imageOne from "@/assets/1 (1).jpg";
-import imageTwo from "@/assets/1 (2).jpg";
+import imageOne from "@/assets/1 (1).jpeg";
+import imageTwo from "@/assets/1 (2).jpeg";
 import videoOne from "@/assets/1 (1).mp4";
 import videoTwo from "@/assets/1 (2).mp4";
 import videoThree from "@/assets/1 (3).mp4";

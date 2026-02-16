@@ -22,6 +22,7 @@ export interface Event {
     requirements: string[];
     staffCoordinators: string[];
     studentCoordinators: string[];
+    eventCriteria?: string[];
   };
 }
 
@@ -189,10 +190,14 @@ export const events: Event[] = [
     details: {
       fullDescription: "Bug Hunt is an exciting technical event designed to test participants knowledge in Java and Python programming.\nThis game challenges students to identify coding errors and predict program outputs within a limited time",
       rules: [
-      
-        "Round One : Participant will given code snippets in Java and Python with Bugs. They have to find the syntax errors and logical Mistakes",
-        "Round Two : Participant will be given code snippets in Java and Python with output prediction tasks,They have to analyze the code and predict the output",
-        
+        "Team of 1-2 members",
+        "Time will be given for each round",
+        "No external help or internet usage allowed",
+        "Round 1 shortlisted participants can move to Round 2"
+      ],
+      eventCriteria: [
+        "Round 1: Participants will be given code snippets in Java & Python with bugs. They have to find the syntax errors and logical mistakes",
+        "Round 2: Participants will be given code snippets in Java and Python, analyze the code, and predict the output"
       ],
       prizes: [
         "Winners: Trophy + Gift cards",
@@ -289,14 +294,14 @@ export const events: Event[] = [
   {
     id: "workshop",
     icon: Code,
-    title: "Workshop",
+    title: "Workshop on BlockChain",
     desc: "Hands-on deep dive with guided expert sessions.",
     color: "secondary",
     category: "workshop",
     poster: heroBgZ,
     posterPalette: ["#0f766e", "#06b6d4", "#14b8a6"],
     details: {
-      fullDescription: "Get practical, step-by-step guidance from experts. Bring your laptop and follow along as we build and ship together. Ideal for beginners and intermediate participants.",
+      fullDescription: "Get practical, step-by-step guidance from experts. Bring your laptop and follow along as we build and ship together. Ideal for beginners and intermediate participants. Resource Person: Nishant V S (Software Engineer, 4 Years, Innoppl IT Services Pvt Ltd, Chennai). Workshop Topic: BlockChain.",
       rules: [
         "Bring your own laptop",
         "Basic setup instructions provided",

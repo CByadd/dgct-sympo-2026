@@ -378,10 +378,10 @@ const EventDetails = () => {
             >
               <h3 className="font-display text-xl font-bold text-foreground mb-4 flex items-center">
                 <CheckCircle className="mr-2 text-green-500" size={20} />
-                Rules
+                {event.details.eventCriteria ? "Event Criteria" : "Rules"}
               </h3>
               <ul className="space-y-2">
-                {event.details.rules.map((rule, index) => (
+                {(event.details.eventCriteria ?? event.details.rules).map((rule, index) => (
                   <li key={index} className="text-muted-foreground text-sm flex items-start">
                     <span className="text-primary mr-2">-</span>
                     {rule}
