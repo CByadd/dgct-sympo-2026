@@ -2,9 +2,61 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 
 const schedule = [
-  { day: "9.00 AM", title: "Flame Ignition", events: ["Opening Ceremony", "Hackathon Kickoff", "Tech Talks Round 1", "Gaming Arena Opens"] },
-  { day: "12.00 PM", title: "Water Surge", events: ["Art Battle", "Quiz Quest Finals", "Workshop Sessions"] },
-  { day: "3.00 PM", title: "Thunder Strike", events: ["Hackathon Submissions", "Grand Finals", "Prize Ceremony", "Closing Festival"] },
+  {
+    day: "10.00 AM to 12.30 PM",
+    title: "Workshop (Blockchain)",
+    events: ["AC Seminar Hall (Second Floor)"],
+  },
+  {
+    day: "9.30 AM to 12.00 PM",
+    title: "Paper Presentation",
+    events: ["Seminar Hall-I (Second Floor)"],
+  },
+  {
+    day: "9.30 AM to 11.00 PM",
+    title: "Project Demo",
+    events: ["Seminar Hall-II (Second Floor)"],
+  },
+  {
+    day: "10.00 AM to 11.30 PM",
+    title: "Bug Hunt",
+    events: ["CISCO Lab (Ground Floor)"],
+  },
+  {
+    day: "10.00 AM to 11.30 PM",
+    title: "Tech Quiz",
+    events: ["III A Class Room (Second Floor)"],
+  },
+  {
+    day: "11.00 AM to 12.30 PM",
+    title: "Razzle Dazzle",
+    events: ["III B Class Room (Second Floor)"],
+  },
+  {
+    day: "11.00 AM to 12.30 PM",
+    title: "Puzzle Festa",
+    events: ["II B Class Room (Second Floor)"],
+  },
+  {
+    day: "11.00 AM to 12.30 PM",
+    title: "Beyond Belief",
+    events: ["II A Class Room (Second Floor)"],
+  },
+  {
+    day: "11.00 PM to 12.30 PM",
+    title: "Lunch Distribution (I & II CSE students)",
+    events: ["I CSE A Class Room (Third Floor)"],
+  },
+  {
+    day: "11.00 PM to 12.30 PM",
+    title: "Lunch Distribution (III & IV CSE students)",
+    events: ["I CSE B Class Room (Third Floor)"],
+  },
+  {
+    day: "2.00 PM to 3.00 PM",
+    title: "Prize and Certificate",
+    events: ["Seminar Hall-I (Second Floor)"],
+  },
 ];
 
 const Schedule = () => {

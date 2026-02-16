@@ -107,7 +107,7 @@ export const events: Event[] = [
     poster: heroBgZ,
     posterPalette: ["#7f1d1d", "#dc2626", "#ea580c"],
     details: {
-      fullDescription: "Demonstrate your working models, applications, or prototypes and explain how they solve real-world problems. Creativity, functionality, and innovation are the keys to standing out in this hands-on event.",
+      fullDescription: "The Project Demo is a major technical event organized as part of the symposium to encourage students to present their innovative ideas through practical implementation. This event provides a valuable platform for participants to demonstrate their technical knowledge, creativity, and problem-solving abilities by showcasing a working model or prototype.",
       rules: [
         "Fair play mandatory",
         "No cheating or exploits",
@@ -121,9 +121,9 @@ export const events: Event[] = [
       ],
       schedule: "Ongoing throughout the symposium",
       requirements: [
-        "Gaming device",
-        "Basic gaming skills",
-        "Event registration"
+        "Teams must consist of 2 to 4 members.",
+        "Prototype is compulsory",
+        "The time limit is 5–6 minutes for each team"
       ],
       staffCoordinators: [
         "Mr.T.Subramani, AP/CSE"
@@ -182,12 +182,12 @@ export const events: Event[] = [
     poster: heroBgP,
     posterPalette: ["#0f172a", "#2563eb", "#22d3ee"],
     details: {
-      fullDescription: "Participants race against time to identify and debug errors in given programs. This event challenges your logical thinking, debugging skills, and attention to detail under pressure.",
+      fullDescription: "Bug Hunt is an exciting technical event designed to test participants knowledge in Java and Python programming.\nThis game challenges students to identify coding errors and predict program outputs within a limited time",
       rules: [
-        "Teams of 3-5 members",
-        "Multiple rounds",
-        "Buzzer system for answers",
-        "No external help allowed"
+      
+        "Round One : Participant will given code snippets in Java and Python with Bugs. They have to find the syntax errors and logical Mistakes",
+        "Round Two : Participant will be given code snippets in Java and Python with output prediction tasks,They have to analyze the code and predict the output",
+        
       ],
       prizes: [
         "Winners: Trophy + Gift cards",
@@ -195,18 +195,18 @@ export const events: Event[] = [
       ],
       schedule: "Evening session on Day 2",
       requirements: [
-        "General knowledge",
-        "Team coordination",
-        "Quick thinking"
+        "Each team consists of 1–2 members",
+        "Time limit will be given for each round",
+        "No external help or internet usage allowed"
       ],
       staffCoordinators: [
         "Ms.T.Kirubhavathi, AP/CSE",
-        "Mr.R.Makendran, AP/CSE"
+       
       ],
       studentCoordinators: [
         "Nandhini R - IV YR",
         "Divya Darshini V - III YR",
-        "Jeeva L - IV YR"
+        
       ]
     }
   },
@@ -220,12 +220,12 @@ export const events: Event[] = [
     poster: heroBg,
     posterPalette: ["#5b21b6", "#d946ef", "#f97316"],
     details: {
-      fullDescription: "A thrilling event filled with mind-bending illusions, surprising facts, and unbelievable challenges. Question reality, test your intuition, and experience moments that go far beyond belief.",
+      fullDescription: "Can you spot the real story? Face off against unbelievable truths and convincing lies, make your choice each round, and stay in the game to win!",
       rules: [
-        "Open categories for performances",
-        "Cosplay judged on accuracy and presentation",
-        "Respectful themes only",
-        "Time limits per act"
+        "Two members per team",
+        "Two stories per round — one true, one fake",
+        "Trust your instincts and make your choice",
+        
       ],
       prizes: [
         "Best Performance: Trophy + Recognition",
@@ -234,9 +234,8 @@ export const events: Event[] = [
       ],
       schedule: "Throughout the event, peak during evenings",
       requirements: [
-        "Performance skills or costume",
-        "Registration for participation",
-        "Positive energy"
+        "Participants must choose between two news stories each round. Correct answers move you closer to winning.",
+        "Final survivors compete for the prize"
       ],
       staffCoordinators: [
         "Dr.C.Vinothkumar, AP/Maths"

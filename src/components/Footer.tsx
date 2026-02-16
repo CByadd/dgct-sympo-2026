@@ -43,7 +43,7 @@ const Footer = () => {
           </div>
 
           {/* Contact */}
-          <div>
+          {/* <div>
             <h4 className="font-display text-lg text-foreground mb-4">Contact</h4>
             <div className="space-y-3 text-sm text-muted-foreground">
               <div className="flex items-center gap-3">
@@ -59,7 +59,7 @@ const Footer = () => {
                 <span>DGCT, India</span>
               </div>
             </div>
-          </div>
+          </div> */}
 
           {/* Social */}
           <div className="flex gap-4">
