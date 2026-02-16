@@ -20,6 +20,8 @@ export interface Event {
     prizes: string[];
     schedule: string;
     requirements: string[];
+    staffCoordinators: string[];
+    studentCoordinators: string[];
   };
 }
 
@@ -28,13 +30,13 @@ export const events: Event[] = [
     id: "paper-presentation",
     icon: Code,
     title: "Paper Presentation",
-    desc: "48-hour coding marathon. Build, ship, conquer.",
+    desc: "Showcase your ideas and research with confidence!",
     color: "primary",
     category: "technical",
     poster: heroBg,
     posterPalette: ["#6d1111", "#ef4444", "#f59e0b"],
     details: {
-      fullDescription: "Dive into an intense 48-hour coding challenge where innovation meets creativity. Teams will collaborate to build groundbreaking solutions to real-world problems. From ideation to deployment, unleash your potential and conquer the coding arena.",
+      fullDescription: "Participants present innovative papers on technical or emerging topics before an expert panel. This event tests your research depth, clarity of thought, presentation skills, and ability to answer challenging questions.",
       rules: [
         "Teams of 2-4 members",
         "All code must be original",
@@ -51,6 +53,13 @@ export const events: Event[] = [
         "Laptop with development environment",
         "Basic coding knowledge",
         "Idea submission before event"
+      ],
+      staffCoordinators: [
+        "Mr.A.S.Althaf Ahammed, AP/CSE"
+      ],
+      studentCoordinators: [
+        "Anandhakrishnan G - IV YR",
+        "Vaishnavi S - III YR"
       ]
     }
   },
@@ -58,13 +67,13 @@ export const events: Event[] = [
     id: "razzle-dazzle",
     icon: Palette,
     title: "Razzle Dazzle",
-    desc: "Industry speakers share cutting-edge insights.",
+    desc: "Unleash your talent and steal the spotlight!",
     color: "accent",
     category: "non-technical",
     poster: heroBgP,
     posterPalette: ["#0f766e", "#06b6d4", "#f59e0b"],
     details: {
-      fullDescription: "Join industry leaders and experts as they share their knowledge on the latest trends in technology. From AI advancements to blockchain innovations, these talks will inspire and educate attendees on the future of tech.",
+      fullDescription: "A vibrant platform for music, dance, drama, and creative performances. Express yourself, entertain the crowd, and light up the stage with your energy and originality.",
       rules: [
         "Open to all attendees",
         "Q&A sessions after each talk",
@@ -78,6 +87,13 @@ export const events: Event[] = [
       requirements: [
         "Registration for talks",
         "Interest in technology"
+      ],
+      staffCoordinators: [
+        "Mr.R.Jaikumar, AP/Phy"
+      ],
+      studentCoordinators: [
+        "Gokulnath M - III YR",
+        "Goutham R - II YR"
       ]
     }
   },
@@ -85,13 +101,13 @@ export const events: Event[] = [
     id: "project Demo",
     icon: Gamepad2,
     title: "Project Demo",
-    desc: "Showcase your innovative projects.",
+    desc: "Turn ideas into reality!",
     color: "primary",
     category: "technical",
     poster: heroBgZ,
     posterPalette: ["#7f1d1d", "#dc2626", "#ea580c"],
     details: {
-      fullDescription: "Enter the ultimate gaming battlefield! Compete in high-stakes esports tournaments or enjoy casual gaming sessions. From FPS showdowns to strategy games, there's something for every gamer.",
+      fullDescription: "Demonstrate your working models, applications, or prototypes and explain how they solve real-world problems. Creativity, functionality, and innovation are the keys to standing out in this hands-on event.",
       rules: [
         "Fair play mandatory",
         "No cheating or exploits",
@@ -108,20 +124,27 @@ export const events: Event[] = [
         "Gaming device",
         "Basic gaming skills",
         "Event registration"
+      ],
+      staffCoordinators: [
+        "Mr.T.Subramani, AP/CSE"
+      ],
+      studentCoordinators: [
+        "Kamaleshwarr R - IV YR",
+        "Nithiyanila S - III YR"
       ]
     }
   },
   {
-    id: "ads-zap",
+    id: "puzzle-festa",
     icon: Mic,
-    title: "ADS-ZAP",
-    desc: "Live anime art competition with a twist.",
+    title: "Puzzle Festa",
+    desc: "Crack the code and solve the mystery!",
     color: "accent",
     category: "non-technical",
     poster: novitasLogo,
     posterPalette: ["#6b21a8", "#db2777", "#f59e0b"],
     details: {
-      fullDescription: "Unleash your artistic side in this live anime-inspired art competition. Create stunning pieces on the spot, with unique twists to challenge your creativity. Judges will evaluate based on originality and execution.",
+      fullDescription: "A fun-filled challenge packed with brain teasers, riddles, and logical puzzles. This event sharpens your problem-solving skills while keeping the excitement alive at every level.",
       rules: [
         "Time limit: 2 hours",
         "Anime theme mandatory",
@@ -138,20 +161,28 @@ export const events: Event[] = [
         "Artistic skills",
         "Registration in advance",
         "Bring your own inspiration"
+      ],
+      staffCoordinators: [
+        "Ms.Ramya, AP/CSE"
+      ],
+      studentCoordinators: [
+        "Chandra Mohan R - III YR",
+        "Srinivash R.T - II YR",
+        "Ummai Kulsam A - IV YR"
       ]
     }
   },
   {
-    id: "code-debugging",
+    id: "bug-hunt",
     icon: Brain,
-    title: "Code Debugging",
-    desc: "Solve coding challenges and debug problems.",
+    title: "Bug Hunt",
+    desc: "Find it. Fix it. Conquer it.",
     color: "primary",
     category: "technical",
     poster: heroBgP,
     posterPalette: ["#0f172a", "#2563eb", "#22d3ee"],
     details: {
-      fullDescription: "Embark on a quest of knowledge! This quiz covers a wide range of topics from technology to pop culture. Teams compete in a battle of wits, with questions getting progressively harder.",
+      fullDescription: "Participants race against time to identify and debug errors in given programs. This event challenges your logical thinking, debugging skills, and attention to detail under pressure.",
       rules: [
         "Teams of 3-5 members",
         "Multiple rounds",
@@ -167,6 +198,15 @@ export const events: Event[] = [
         "General knowledge",
         "Team coordination",
         "Quick thinking"
+      ],
+      staffCoordinators: [
+        "Ms.T.Kirubhavathi, AP/CSE",
+        "Mr.R.Makendran, AP/CSE"
+      ],
+      studentCoordinators: [
+        "Nandhini R - IV YR",
+        "Divya Darshini V - III YR",
+        "Jeeva L - IV YR"
       ]
     }
   },
@@ -174,13 +214,13 @@ export const events: Event[] = [
     id: "beyond-belief",
     icon: Music,
     title: "Beyond Belief",
-    desc: "Performances, music, and anime cosplay.",
+    desc: "Expect the unexpected!",
     color: "accent",
     category: "non-technical",
     poster: heroBg,
     posterPalette: ["#5b21b6", "#d946ef", "#f97316"],
     details: {
-      fullDescription: "Celebrate diversity through performances, music, and cosplay! Showcase your talents in dance, singing, or anime-inspired costumes. It's a vibrant display of culture and creativity.",
+      fullDescription: "A thrilling event filled with mind-bending illusions, surprising facts, and unbelievable challenges. Question reality, test your intuition, and experience moments that go far beyond belief.",
       rules: [
         "Open categories for performances",
         "Cosplay judged on accuracy and presentation",
@@ -197,6 +237,12 @@ export const events: Event[] = [
         "Performance skills or costume",
         "Registration for participation",
         "Positive energy"
+      ],
+      staffCoordinators: [
+        "Dr.C.Vinothkumar, AP/Maths"
+      ],
+      studentCoordinators: [
+        "Madhu Mithra M - III YR"
       ]
     }
   },
@@ -204,13 +250,13 @@ export const events: Event[] = [
     id: "tech-quiz",
     icon: Brain,
     title: "Tech Quiz",
-    desc: "Test your knowledge across domains.",
+    desc: "Think fast, think smart!",
     color: "primary",
     category: "technical",
     poster: heroBgP,
     posterPalette: ["#0f172a", "#2563eb", "#22d3ee"],
     details: {
-      fullDescription: "Embark on a quest of knowledge! This quiz covers a wide range of topics from technology to pop culture. Teams compete in a battle of wits, with questions getting progressively harder.",
+      fullDescription: "A high-energy quiz covering technology, science, current trends, and logical reasoning. Multiple rounds test your knowledge, speed, and accuracy as you compete for the top spot.",
       rules: [
         "Teams of 3-5 members",
         "Multiple rounds",
@@ -226,6 +272,13 @@ export const events: Event[] = [
         "General knowledge",
         "Team coordination",
         "Quick thinking"
+      ],
+      staffCoordinators: [
+        "Ms.S.Kalaivani, AP/CSE"
+      ],
+      studentCoordinators: [
+        "Nishalini S - III YR",
+        "Sri Sandhiya N - IV YR"
       ]
     }
   },
@@ -254,6 +307,14 @@ export const events: Event[] = [
       requirements: [
         "Laptop with Wi-Fi",
         "Interest in building projects"
+      ],
+      staffCoordinators: [
+        "Ms.S.Sathya, AP/CSE",
+        "Ms.Rakshanadevi, AP/CSE (Registration)"
+      ],
+      studentCoordinators: [
+        "Vishnu Shri M - IV YR",
+        "Jayashree M - III YR"
       ]
     }
   }

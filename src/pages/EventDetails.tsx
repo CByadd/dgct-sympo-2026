@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowLeft, Trophy, Clock, Users, CheckCircle } from "lucide-react";
+import { ArrowLeft, Trophy, Users, CheckCircle } from "lucide-react";
 import { events } from "@/data/events";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
@@ -340,7 +340,7 @@ const EventDetails = () => {
         </Button>
 
         <div className="max-w-4xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-8 mb-12">
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-8 mb-12">
             <motion.div
               initial={{ opacity: 0, x: -30 }}
               animate={{ opacity: 1, x: 0 }}
@@ -353,7 +353,7 @@ const EventDetails = () => {
               </p>
             </motion.div>
 
-            <motion.div
+            {/* <motion.div
               initial={{ opacity: 0, x: 30 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 0.6, duration: 0.6 }}
@@ -366,10 +366,10 @@ const EventDetails = () => {
               <p className="text-muted-foreground">
                 {event.details.schedule}
               </p>
-            </motion.div>
+            </motion.div> */}
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 mb-12">
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-8 mb-12">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -430,6 +430,42 @@ const EventDetails = () => {
               </ul>
             </motion.div>
           </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 1.3, duration: 0.6 }}
+            className="bg-card/75 backdrop-blur-2xl border border-white/15 rounded-xl p-8 mb-12 shadow-[0_20px_50px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(255,255,255,0.08),inset_0_-12px_24px_rgba(0,0,0,0.45)]"
+          >
+            <h3 className="font-display text-2xl font-bold text-foreground mb-6 flex items-center">
+              <Trophy className="mr-2 text-amber-500" size={22} />
+              Event Coordinators
+            </h3>
+            <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-8">
+              <div>
+                <h4 className="text-lg font-semibold text-foreground mb-3">Staff Coordinator</h4>
+                <ul className="space-y-2">
+                  {event.details.staffCoordinators.map((coordinator, index) => (
+                    <li key={index} className="text-muted-foreground text-sm flex items-start">
+                      <span className="text-primary mr-2">-</span>
+                      {coordinator}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h4 className="text-lg font-semibold text-foreground mb-3">Student Coordinator</h4>
+                <ul className="space-y-2">
+                  {event.details.studentCoordinators.map((coordinator, index) => (
+                    <li key={index} className="text-muted-foreground text-sm flex items-start">
+                      <span className="text-primary mr-2">-</span>
+                      {coordinator}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </motion.div>
 
           <motion.div
             initial={{ opacity: 0, y: 30 }}

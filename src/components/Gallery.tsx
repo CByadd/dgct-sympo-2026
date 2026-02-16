@@ -9,9 +9,9 @@ import videoThree from "@/assets/1 (3).mp4";
 const galleryItems = [
   {
     id: "video-1",
-    title: "Arena Highlights",
+    title: "Team Energy",
     type: "video",
-    src: videoOne,
+    src: videoThree,
     className: "md:col-span-3 md:row-span-2",
   },
   {
@@ -37,9 +37,9 @@ const galleryItems = [
   },
   {
     id: "video-3",
-    title: "Team Energy",
+    title: "Arena Highlights",
     type: "video",
-    src: videoThree,
+    src: videoOne,
     className: "md:col-span-2",
   },
 ];

@@ -320,8 +320,8 @@ const Hero = () => {
   transition={{ duration: 1, delay: 0.2 }}
   className="mb-6 space-y-1"
 >
-  <p className="text-[10px] sm:text-xs md:text-4xl uppercase tracking-[0.18em] sm:tracking-[0.25em] text-foreground font-medium text-center whitespace-normal md:whitespace-nowrap">
-    Dhirajlal Gandhi College of Technology
+  <p className="text-[10px] sm:text-xs md:text-3xl uppercase tracking-[0.18em] sm:tracking-[0.25em] text-foreground font-medium text-center whitespace-normal md:whitespace-nowrap">
+    Dhirajlal Gandhi College of Technology (Autonomous)
   </p>
 
   <p className="text-[10px] sm:text-xs md:text-2xl uppercase tracking-[0.16em] sm:tracking-[0.2em] text-foreground text-center whitespace-normal md:whitespace-nowrap">

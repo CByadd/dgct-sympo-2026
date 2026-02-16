@@ -17,9 +17,18 @@ const LogoStrip = () => {
           <div className="flex items-center justify-center gap-4 mb-6">
             <div className="h-px w-12 md:w-20 bg-border/60" />
             <p className="text-center text-xs tracking-[0.35em] uppercase text-accent">
-              Associate With
+              Association With
             </p>
             <div className="h-px w-12 md:w-20 bg-border/60" />
+          </div>
+          <div className="mb-6 rounded-xl border border-white/10 bg-background/30 px-4 py-4 text-center">
+            <p className="text-xs tracking-[0.28em] uppercase text-secondary mb-3">
+              Staff Coordinators
+            </p>
+            <p className="text-sm text-foreground">Ms.J.Maheswari AP/CSE</p>
+            <p className="text-sm text-muted-foreground mb-2">Ph: 9150509038</p>
+            <p className="text-sm text-foreground">Ms.P.Vimala AP/CSE</p>
+            <p className="text-sm text-muted-foreground">Ph: 9789511939</p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {logos.map((logo) => (
