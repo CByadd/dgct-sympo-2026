@@ -36,12 +36,14 @@ export const events: Event[] = [
     poster: heroBg,
     posterPalette: ["#6d1111", "#ef4444", "#f59e0b"],
     details: {
-      fullDescription: "Participants present innovative papers on technical or emerging topics before an expert panel. This event tests your research depth, clarity of thought, presentation skills, and ability to answer challenging questions.",
+      fullDescription: "The Project Demo is a major technical event conducted as part of the Technical Symposium by the Department of Computer Science and Engineering. Participants can demonstrate idea from any technical domain related to real-world applications or emerging technologies, highlighting their technical knowledge, creativity, and problem-solving skills",
       rules: [
-        "Teams of 2-4 members",
-        "All code must be original",
-        "Judging based on innovation, functionality, and presentation",
-        "No external APIs without permission"
+        "Online Registration Will be Given First Preferences",
+        "Teams of Maximum 4 members",
+        "Slide should 6 - 10",
+        "Maximum time limit to present is 5 minutes",
+        "Participants should report to the venue before 15 minutes"
+        
       ],
       prizes: [
         "1st Place: $5000 + Tech gadgets",
@@ -50,9 +52,10 @@ export const events: Event[] = [
       ],
       schedule: "Starts at 9 AM on Day 1, ends at 9 AM on Day 3",
       requirements: [
-        "Laptop with development environment",
-        "Basic coding knowledge",
-        "Idea submission before event"
+        // "Laptop with development environment",
+        // "Basic coding knowledge",
+       "Topic Must be Related to Computer Science or Emerging Technologies",
+        "Participant should have their Presentation Copy in an USB Drive and also keep a back up copy"
       ],
       staffCoordinators: [
         "Mr.A.S.Althaf Ahammed, AP/CSE"
@@ -107,12 +110,14 @@ export const events: Event[] = [
     poster: heroBgZ,
     posterPalette: ["#7f1d1d", "#dc2626", "#ea580c"],
     details: {
-      fullDescription: "The Project Demo is a major technical event organized as part of the symposium to encourage students to present their innovative ideas through practical implementation. This event provides a valuable platform for participants to demonstrate their technical knowledge, creativity, and problem-solving abilities by showcasing a working model or prototype.",
+      fullDescription: "The Project Demo is a major technical event organized as part of the symposium to encourage students to present their innovative ideas through practical implementation. This event provides a valuable platform for participants to demonstrate their technical knowledge, creativity, and problem-solving abilities by showcasing a working prototype, model, or live demo",
       rules: [
-        "Fair play mandatory",
-        "No cheating or exploits",
-        "Team sizes vary by game",
-        "Registration required for tournaments"
+        "Online Registration Will be Given First Preferences",
+        "Team size: 2-4 members",
+        "Prototype demonstration required",
+        "Each Team will be given 5-10 minutes for Demo Explanation",
+        "Projects must be related to Computer Science or Emerging Technologies",
+        
       ],
       prizes: [
         "Champion Trophy + Gaming setup",
@@ -121,9 +126,9 @@ export const events: Event[] = [
       ],
       schedule: "Ongoing throughout the symposium",
       requirements: [
-        "Teams must consist of 2 to 4 members.",
+        "Laptop with necessary software / Demo",
         "Prototype is compulsory",
-        "The time limit is 5–6 minutes for each team"
+      
       ],
       staffCoordinators: [
         "Mr.T.Subramani, AP/CSE"
