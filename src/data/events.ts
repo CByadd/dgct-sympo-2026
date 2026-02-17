@@ -276,7 +276,6 @@ export const events: Event[] = [
       schedule: "Evening session on Day 2",
       requirements: [
         "General knowledge",
-        "Team coordination",
         "Quick thinking"
       ],
       staffCoordinators: [
