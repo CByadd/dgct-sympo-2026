@@ -262,9 +262,9 @@ export const events: Event[] = [
     poster: heroBgP,
     posterPalette: ["#0f172a", "#2563eb", "#22d3ee"],
     details: {
-      fullDescription: "A high-energy quiz covering technology, science, current trends, and logical reasoning. Multiple rounds test your knowledge, speed, and accuracy as you compete for the top spot.",
+      fullDescription: "Tech Titans is a knowledge-based technical quiz designed to test students' understanding of current technologies, programming concepts, networking, cybersecurity, and leading tech companies. The event promotes analytical thinking, teamwork, and awareness of emerging industry trends.",
       rules: [
-        "Teams of 3-5 members",
+        "Single Player",
         "Multiple rounds",
         "Buzzer system for answers",
         "No external help allowed"
