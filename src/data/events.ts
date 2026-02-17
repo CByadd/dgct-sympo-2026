@@ -264,7 +264,7 @@ export const events: Event[] = [
     details: {
       fullDescription: "Tech Titans is a knowledge-based technical quiz designed to test students' understanding of current technologies, programming concepts, networking, cybersecurity, and leading tech companies. The event promotes analytical thinking, teamwork, and awareness of emerging industry trends.",
       rules: [
-        "Single Player",
+        "Single Player", 
         "Multiple rounds",
         "Buzzer system for answers",
         "No external help allowed"
