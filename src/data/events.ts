@@ -96,6 +96,7 @@ export const events: Event[] = [
         "Mr.R.Jaikumar, AP/Phy"
       ],
       studentCoordinators: [
+        "Sri Sandhiya N - IV YR",
         "Gokulnath M - III YR",
         "Goutham R - II YR"
       ]
@@ -174,7 +175,7 @@ export const events: Event[] = [
       studentCoordinators: [
         "Chandra Mohan R - III YR",
         "Srinivash R.T - II YR",
-        "Ummai Kulsam A - IV YR"
+       
       ]
     }
   },
@@ -246,6 +247,7 @@ export const events: Event[] = [
         "Dr.C.Vinothkumar, AP/Maths"
       ],
       studentCoordinators: [
+         "Ummai Kulsam A - IV YR",
         "Madhu Mithra M - III YR"
       ]
     }
@@ -281,8 +283,9 @@ export const events: Event[] = [
         "Ms.S.Kalaivani, AP/CSE"
       ],
       studentCoordinators: [
+         "Jeeva L - IV YR",
         "Nishalini S - III YR",
-        "Jeeva L - IV YR"
+       
       ]
     }
   },
