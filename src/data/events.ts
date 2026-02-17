@@ -282,7 +282,7 @@ export const events: Event[] = [
       ],
       studentCoordinators: [
         "Nishalini S - III YR",
-        "Sri Sandhiya N - IV YR"
+        "Jeeva L - IV YR"
       ]
     }
   },
